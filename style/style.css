@@ -144,6 +144,7 @@ main {
   align-items: center;
   margin-top: 85px;
   gap: 73px;
+  margin-bottom: 140px;
 }
 
 .team-image-container {
@@ -331,3 +332,117 @@ main {
 
 
 
+/* footer section  */
+
+.copyright-alert{
+  background-color: #FFF4E7;
+  margin: 0 auto;
+  margin-top: 130px;
+  margin-bottom: 10px;
+  max-width: 1440px;
+  border-radius: 8px;
+  
+}
+
+.footer-title{
+  font-size: 1.25rem;
+  font-weight: 400;
+  text-align: center;
+  padding-top: 38px;
+  padding-bottom: 38px;
+  
+}
+
+
+/* feature-section */
+
+
+#feature-section-title{
+  border-left: 5px solid #FF900E;
+  padding-left: 21px;
+  margin: 0;
+  margin-bottom: 24px;
+}
+
+.features{
+  display: flex;
+  gap: 140px;
+}
+
+.feature-cart-title{
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin:0;
+  }
+
+  .feature-cart{
+    padding: 30px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+
+  .feature-cart-description{
+    font-size: 1rem;
+    margin:0;
+    margin-top: 10px;
+  }
+
+  .feature-section-description{
+     font-size: 1rem;
+    margin:0;
+    margin-bottom: 50px;
+  }
+
+  #feature-btn{
+    margin: 0;
+    
+    margin-left: -92px;
+    margin-top: -100px;
+  }
+
+  #experience-btn-year{
+    font-size: 4.063rem;
+    font-weight: 700;
+  }
+  #experience-btn-description{
+    font-size: 1.563rem;
+    font-weight: 500;
+  }
+  .features-image{
+    width: 100%;
+  }
+
+  /* feature-section responsive */
+
+  @media screen and (max-width: 576px){
+    .features{
+      flex-direction: column;
+    }
+
+    #feature-btn{
+    margin-left: 0px;
+    margin-top: 20px;
+    margin-right: 0px;
+    justify-items: center;
+    
+   
+  }
+
+  
+
+  }
+
+  @media screen and (min-width: 576px) and (max-width: 992px){
+    .features{
+      flex-direction: column;
+    }
+
+  #feature-btn{
+    margin-left: 20px;
+    margin-top: 20px;
+   
+  }
+
+
+  }
